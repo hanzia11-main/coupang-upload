@@ -35,6 +35,21 @@ description: 상품 폴더를 쿠팡에 임시저장하는 기능을 만들거�
 | AI 상품명과 검색어 | [title.md](references/title.md) |
 | 화면, 팝업, 자동 흐름 | [screen.md](references/screen.md) |
 
+## 만드는 순서
+
+팝업 틀을 1단계에서 먼저 만들고, 단계마다 기능을 하나씩 채운다. 요청받은 단계의 줄만 만든다.
+
+| 단계 | 만드는 것 | 읽을 문서 | 이 단계에서 하지 않는 것 |
+|---|---|---|---|
+| 역할 부여 | 직원 4명의 역할 | office.md | 업로드 기능 |
+| 1 | 팝업 틀, 상품 폴더 읽기 | office.md, screen.md, input.md | 외부 연결 |
+| 2 | 판매자 환경설정, 금고, 파일에서 불러오기 | seller.md, screen.md | 외부 연결 |
+| 3 | 쿠팡·Google 연결, 출고지·반품지 조회 | coupang-api.md, google-drive.md | 상품 등록 요청 |
+| 4 | 고시정보와 옵션 채우기 | coupang-api.md, screen.md | AI 호출 |
+| 5 | AI 상품명과 검색어, 상품명 선택 팝업 | title.md, screen.md | 이미지 업로드 |
+| 6 | 이미지 주소, 전송 내용 검사 | google-drive.md, payload.md | 상품 등록 요청 |
+| 7 | 임시저장, 중복 방지, 자동 흐름 연결 | duplicate.md, payload.md, coupang-api.md, screen.md | 판매 승인 요청 |
+
 ## 전체 흐름
 
 | 순서 | 하는 일 | 맡는 쪽 | 밖으로 나가는 것 |
