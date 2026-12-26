@@ -5,6 +5,7 @@
 - OAuth 클라이언트 유형은 **웹 애플리케이션**, PKCE 사용, 범위는 `https://www.googleapis.com/auth/drive`다.
 - 리디렉션 주소: `http://127.0.0.1:3000/o/<사무실 id>/api/seller/google/callback` (`localhost`로 접속하면 그 주소도 등록)
 - 이미지 폴더 안에 `날짜_상품폴더이름_번호` 폴더(예: `20261226_01_P029_패브릭티슈커버_1`, 날짜는 한국 시간)를 만들어 대표·상세 2장을 올린다.
+- 같은 이름의 폴더가 있으면 번호를 하나 올린다.
 - 두 파일을 "링크가 있는 누구나 보기"로 바꾼다.
 - 주소 형식: `https://drive.google.com/uc?export=download&id=파일ID`
 - 로그인 없이 이미지가 열리는지 확인한다. 안 열리면 실패다.
